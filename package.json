@@ -1,0 +1,16 @@
+{
+  "name": "nichan-retail",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Modular local-first retail automation suite",
+  "scripts": {
+    "dev": "pnpm --filter @nichan-retail/web-suite dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  },
+  "packageManager": "pnpm@9.15.0"
+}
