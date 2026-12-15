@@ -61,7 +61,7 @@ const TOOLS: ToolCard[] = [
     description:
       'Analiza tus ingresos por método de pago, productos más vendidos y mercancía sin rotación.',
     icon: BarChart3,
-    status: 'Próximamente',
+    status: 'Disponible',
     accentClass: 'bg-rose-100 text-rose-700',
   },
 ];

@@ -4,8 +4,8 @@ import { CatalogPage } from './pages/CatalogPage';
 import { HomePage } from './pages/HomePage';
 import { MarginsPage } from './pages/MarginsPage';
 import { NormalizerPage } from './pages/NormalizerPage';
-import { PlaceholderPage } from './pages/PlaceholderPage';
 import { QrLabelsPage } from './pages/QrLabelsPage';
+import { ReportsPage } from './pages/ReportsPage';
 
 export function App() {
   return (
@@ -17,15 +17,7 @@ export function App() {
           <Route path="/catalog" element={<CatalogPage />} />
           <Route path="/margins" element={<MarginsPage />} />
           <Route path="/qr-labels" element={<QrLabelsPage />} />
-          <Route
-            path="/reports"
-            element={
-              <PlaceholderPage
-                title="Módulo 5: Reporte de Ventas y Cierre"
-                description="Próximamente podrás analizar tus cierres de caja, productos más vendidos y mercancía sin rotación."
-              />
-            }
-          />
+          <Route path="/reports" element={<ReportsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>

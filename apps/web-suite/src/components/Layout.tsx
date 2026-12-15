@@ -28,13 +28,15 @@ const NAV_ITEMS: NavItem[] = [
   { to: '/catalog', label: 'Catálogo Web', icon: BookOpen },
   { to: '/margins', label: 'Márgenes', icon: Calculator },
   { to: '/qr-labels', label: 'Etiquetas QR', icon: QrCode },
-  { to: '/reports', label: 'Reportes', icon: BarChart3, badge: 'Pronto' },
+  { to: '/reports', label: 'Reportes', icon: BarChart3 },
 ];
 
 export function Layout() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const validProducts = useAppStore((state) => state.validProducts);
+  const sales = useAppStore((state) => state.sales);
   const clearInventory = useAppStore((state) => state.clearInventory);
+  const clearAllData = useAppStore((state) => state.clearAllData);
 
   return (
     <div className="min-h-screen flex flex-col md:flex-row bg-slate-50 text-slate-900">
@@ -98,6 +100,19 @@ export function Layout() {
             );
           })}
         </nav>
+
+        {(validProducts.length > 0 || sales.length > 0) && (
+          <div className="p-3 mt-4 border-t border-slate-800">
+            <button
+              type="button"
+              onClick={clearAllData}
+              className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-lg text-xs font-medium text-slate-300 hover:text-red-300 hover:bg-slate-800 transition-colors"
+            >
+              <Trash2 className="w-3.5 h-3.5" />
+              Limpiar datos locales
+            </button>
+          </div>
+        )}
       </aside>
 
       {/* Main content area */}
