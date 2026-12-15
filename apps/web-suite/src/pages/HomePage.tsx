@@ -34,7 +34,7 @@ const TOOLS: ToolCard[] = [
     description:
       'Crea un catálogo web HTML autocontenido y mensajes formateados listos para compartir por WhatsApp.',
     icon: BookOpen,
-    status: 'Próximamente',
+    status: 'Disponible',
     accentClass: 'bg-blue-100 text-blue-700',
   },
   {

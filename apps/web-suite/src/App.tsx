@@ -1,5 +1,6 @@
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
+import { CatalogPage } from './pages/CatalogPage';
 import { HomePage } from './pages/HomePage';
 import { NormalizerPage } from './pages/NormalizerPage';
 import { PlaceholderPage } from './pages/PlaceholderPage';
@@ -11,15 +12,7 @@ export function App() {
         <Route element={<Layout />}>
           <Route path="/" element={<HomePage />} />
           <Route path="/normalizer" element={<NormalizerPage />} />
-          <Route
-            path="/catalog"
-            element={
-              <PlaceholderPage
-                title="Módulo 2: Generador de Catálogo"
-                description="Próximamente podrás generar tu catálogo HTML autocontenido y textos formateados para WhatsApp con un clic."
-              />
-            }
-          />
+          <Route path="/catalog" element={<CatalogPage />} />
           <Route
             path="/margins"
             element={

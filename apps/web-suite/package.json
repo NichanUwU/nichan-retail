@@ -11,6 +11,7 @@
     "test": "echo \"No unit tests for web-suite\""
   },
   "dependencies": {
+    "@nichan-retail/catalog-generator": "workspace:*",
     "@nichan-retail/core-normalizer": "workspace:*",
     "@nichan-retail/shared-types": "workspace:*",
     "lucide-react": "^0.468.0",
