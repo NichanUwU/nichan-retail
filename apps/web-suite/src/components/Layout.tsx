@@ -27,7 +27,7 @@ const NAV_ITEMS: NavItem[] = [
   { to: '/normalizer', label: 'Normalizador', icon: FileSpreadsheet },
   { to: '/catalog', label: 'Catálogo Web', icon: BookOpen },
   { to: '/margins', label: 'Márgenes', icon: Calculator },
-  { to: '/qr-labels', label: 'Etiquetas QR', icon: QrCode, badge: 'Pronto' },
+  { to: '/qr-labels', label: 'Etiquetas QR', icon: QrCode },
   { to: '/reports', label: 'Reportes', icon: BarChart3, badge: 'Pronto' },
 ];
 
@@ -39,7 +39,7 @@ export function Layout() {
   return (
     <div className="min-h-screen flex flex-col md:flex-row bg-slate-50 text-slate-900">
       {/* Mobile header */}
-      <header className="md:hidden flex items-center justify-between bg-slate-900 text-white px-4 py-3">
+      <header className="md:hidden flex items-center justify-between bg-slate-900 text-white px-4 py-3 print:hidden">
         <Link to="/" className="flex items-center gap-2 font-bold text-lg">
           <Package className="w-5 h-5 text-emerald-400" />
           <span>NichanRetail</span>
@@ -58,7 +58,7 @@ export function Layout() {
       <aside
         className={`${
           mobileMenuOpen ? 'block' : 'hidden'
-        } md:block w-full md:w-64 bg-slate-900 text-slate-100 flex-shrink-0 border-r border-slate-800`}
+        } md:block w-full md:w-64 bg-slate-900 text-slate-100 flex-shrink-0 border-r border-slate-800 print:hidden`}
       >
         <div className="hidden md:flex items-center gap-2.5 px-6 py-5 border-b border-slate-800">
           <Package className="w-6 h-6 text-emerald-400" />
@@ -104,7 +104,7 @@ export function Layout() {
       <div className="flex-1 flex flex-col min-w-0">
         {/* Global active inventory banner */}
         {validProducts.length > 0 && (
-          <div className="bg-emerald-50 border-b border-emerald-200 px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+          <div className="bg-emerald-50 border-b border-emerald-200 px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2 print:hidden">
             <div className="flex items-center gap-2 text-sm text-emerald-900">
               <CheckCircle2 className="w-4 h-4 text-emerald-600 flex-shrink-0" />
               <span>

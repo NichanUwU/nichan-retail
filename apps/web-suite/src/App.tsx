@@ -5,6 +5,7 @@ import { HomePage } from './pages/HomePage';
 import { MarginsPage } from './pages/MarginsPage';
 import { NormalizerPage } from './pages/NormalizerPage';
 import { PlaceholderPage } from './pages/PlaceholderPage';
+import { QrLabelsPage } from './pages/QrLabelsPage';
 
 export function App() {
   return (
@@ -15,15 +16,7 @@ export function App() {
           <Route path="/normalizer" element={<NormalizerPage />} />
           <Route path="/catalog" element={<CatalogPage />} />
           <Route path="/margins" element={<MarginsPage />} />
-          <Route
-            path="/qr-labels"
-            element={
-              <PlaceholderPage
-                title="Módulo 4: Etiquetas QR Imprimibles"
-                description="Próximamente podrás generar e imprimir etiquetas con códigos QR para cada producto."
-              />
-            }
-          />
+          <Route path="/qr-labels" element={<QrLabelsPage />} />
           <Route
             path="/reports"
             element={

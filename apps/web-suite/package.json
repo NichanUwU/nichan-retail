@@ -14,6 +14,7 @@
     "@nichan-retail/catalog-generator": "workspace:*",
     "@nichan-retail/core-normalizer": "workspace:*",
     "@nichan-retail/margin-simulator": "workspace:*",
+    "@nichan-retail/qr-labeler": "workspace:*",
     "@nichan-retail/shared-types": "workspace:*",
     "lucide-react": "^0.468.0",
     "papaparse": "^5.4.1",

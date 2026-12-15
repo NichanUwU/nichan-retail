@@ -52,7 +52,7 @@ const TOOLS: ToolCard[] = [
     description:
       'Genera etiquetas con códigos QR hacia tu catálogo o pedido directo por WhatsApp listas para imprimir.',
     icon: QrCode,
-    status: 'Próximamente',
+    status: 'Disponible',
     accentClass: 'bg-purple-100 text-purple-700',
   },
   {
