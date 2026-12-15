@@ -43,7 +43,7 @@ const TOOLS: ToolCard[] = [
     description:
       'Calcula el impacto de descuentos, aumentos de costo y comisiones de pasarela sobre tu ganancia neta.',
     icon: Calculator,
-    status: 'Próximamente',
+    status: 'Disponible',
     accentClass: 'bg-amber-100 text-amber-700',
   },
   {

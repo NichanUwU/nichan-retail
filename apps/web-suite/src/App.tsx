@@ -2,6 +2,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
 import { CatalogPage } from './pages/CatalogPage';
 import { HomePage } from './pages/HomePage';
+import { MarginsPage } from './pages/MarginsPage';
 import { NormalizerPage } from './pages/NormalizerPage';
 import { PlaceholderPage } from './pages/PlaceholderPage';
 
@@ -13,15 +14,7 @@ export function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/normalizer" element={<NormalizerPage />} />
           <Route path="/catalog" element={<CatalogPage />} />
-          <Route
-            path="/margins"
-            element={
-              <PlaceholderPage
-                title="Módulo 3: Simulador de Márgenes"
-                description="Próximamente podrás simular descuentos, variaciones de costos y comisiones de pago."
-              />
-            }
-          />
+          <Route path="/margins" element={<MarginsPage />} />
           <Route
             path="/qr-labels"
             element={

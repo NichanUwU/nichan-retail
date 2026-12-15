@@ -26,7 +26,7 @@ const NAV_ITEMS: NavItem[] = [
   { to: '/', label: 'Inicio', icon: Home },
   { to: '/normalizer', label: 'Normalizador', icon: FileSpreadsheet },
   { to: '/catalog', label: 'Catálogo Web', icon: BookOpen },
-  { to: '/margins', label: 'Márgenes', icon: Calculator, badge: 'Pronto' },
+  { to: '/margins', label: 'Márgenes', icon: Calculator },
   { to: '/qr-labels', label: 'Etiquetas QR', icon: QrCode, badge: 'Pronto' },
   { to: '/reports', label: 'Reportes', icon: BarChart3, badge: 'Pronto' },
 ];

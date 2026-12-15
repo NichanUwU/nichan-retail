@@ -20,6 +20,9 @@ importers:
       '@nichan-retail/core-normalizer':
         specifier: workspace:*
         version: link:../../packages/core-normalizer
+      '@nichan-retail/margin-simulator':
+        specifier: workspace:*
+        version: link:../../packages/margin-simulator
       '@nichan-retail/shared-types':
         specifier: workspace:*
         version: link:../../packages/shared-types
@@ -81,6 +84,16 @@ importers:
         version: 2.1.9(@types/node@26.6.12)
 
   packages/core-normalizer:
+    dependencies:
+      '@nichan-retail/shared-types':
+        specifier: workspace:*
+        version: link:../shared-types
+    devDependencies:
+      vitest:
+        specifier: ^2.1.8
+        version: 2.1.9(@types/node@26.6.12)
+
+  packages/margin-simulator:
     dependencies:
       '@nichan-retail/shared-types':
         specifier: workspace:*
