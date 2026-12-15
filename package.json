@@ -4,10 +4,10 @@
   "private": true,
   "description": "Modular local-first retail automation suite",
   "scripts": {
-    "dev": "pnpm --filter @nichan-retail/web-suite dev",
-    "build": "pnpm -r build",
-    "test": "pnpm -r test",
-    "typecheck": "pnpm -r typecheck"
+    "dev": "corepack pnpm --filter @nichan-retail/web-suite dev",
+    "build": "corepack pnpm -r build",
+    "test": "corepack pnpm -r test",
+    "typecheck": "corepack pnpm -r typecheck"
   },
   "devDependencies": {
     "typescript": "^5.6.3"
